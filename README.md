@@ -1,31 +1,37 @@
-<img align="right" width="36%" src="./noctua.svg" alt="aess / holy opsec — ASCII moth over rooftops" />
-
 # aess
 
-I build Android apps and interactive photo archives. I’m interested in what can stay on the device, from a workout playlist to a whole gallery.
+Android · real-time graphics · local-first software
 
-`holy opsec` · privacy · Unix · open source
+## Projects
 
-<br clear="right" />
+### [Quiet Light](https://github.com/aessqqwx/Quiet-Light)
 
-## Selected work
+Interactive photography archive. 51 photographs, a WebGL spiral and a 331-frame camera sequence.
 
-**[Quiet Light](https://github.com/aessqqwx/Quiet-Light)** &nbsp; / &nbsp; [Enter the gallery ↗](https://aessqqwx.github.io/Quiet-Light/#gallery)
+- Three.js with a CSS fallback and reduced-motion support.
+- Progressive frame loading with a bounded decoded-frame cache.
+- Self-hosted assets and a Content Security Policy checked at build time.
 
-Scroll through 14 photographs on a spiral, then take a camera apart. The [gallery renderer](https://github.com/aessqqwx/Quiet-Light/blob/main/vortex.js) uses Three.js with a CSS fallback. The [camera sequence](https://github.com/aessqqwx/Quiet-Light/blob/main/camera.js) keeps only a few of its 331 frames decoded at a time.
+[Live site](https://aessqqwx.github.io/Quiet-Light/) · [Renderer](https://github.com/aessqqwx/Quiet-Light/blob/main/vortex.js) · [Build tooling](https://github.com/aessqqwx/Quiet-Light/blob/main/tools/sync_pages.py)
 
-**[GymFlow](https://github.com/aessqqwx/GymFlow)** &nbsp; / &nbsp; [Releases](https://github.com/aessqqwx/GymFlow/releases)
+### [GymFlow](https://github.com/aessqqwx/GymFlow)
 
-Log sets, time rests and play music from local files in one Android app. The interface uses Jetpack Compose, with Media3 for background playback. Training history can be backed up as JSON.
+Native Android application for workout logging and offline music playback.
 
-[Android entry point](https://github.com/aessqqwx/GymFlow/blob/main/app/src/main/java/com/aess/gymflow/MainActivity.kt) · [Build configuration](https://github.com/aessqqwx/GymFlow/blob/main/app/build.gradle.kts) · [Test notes](https://github.com/aessqqwx/GymFlow/blob/main/docs/VERIFICATION.md)
+- Kotlin and Jetpack Compose with Material 3.
+- Media3 playback, local playlists and JSON export.
+- Regression tests, lint and APK build workflow.
 
-## Languages & tools
+[Source](https://github.com/aessqqwx/GymFlow/tree/main/app) · [Releases](https://github.com/aessqqwx/GymFlow/releases) · [Verification notes](https://github.com/aessqqwx/GymFlow/blob/main/docs/VERIFICATION.md)
 
-![Kotlin](./kotlin.svg) ![JavaScript](./javascript.svg) ![Python](./python.svg)
+## Stack
 
-![HTML5](./html5.svg) ![CSS](./css.svg) ![WebGL](./webgl.svg) ![Android](./android.svg) ![Git](./git.svg)
+![Kotlin](./kotlin.svg) ![JavaScript](./javascript.svg) ![Python](./python.svg) ![HTML5](./html5.svg) ![CSS](./css.svg) ![WebGL](./webgl.svg) ![Android](./android.svg) ![Git](./git.svg)
 
-## Forum bookmarks
+## Interests
 
-[Privacy Guides](https://discuss.privacyguides.net/) · [Tor Project Forum](https://forum.torproject.org/) · [FreeBSD Forums](https://forums.freebsd.org/)
+Unix, privacy engineering, open-source software.
+
+[FreeBSD Forums](https://forums.freebsd.org/) · [Privacy Guides](https://discuss.privacyguides.net/) · [Tor Project Forum](https://forum.torproject.org/)
+
+<sub><a href="./noctua.svg">noctua.ascii</a></sub>
